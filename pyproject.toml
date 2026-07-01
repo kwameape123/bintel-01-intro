@@ -21,6 +21,7 @@ dependencies = [
     "pandas",          # tabular data manipulation
     "seaborn",         # statistical data visualization
     "matplotlib",      # plotting
+    "pyspark",         # distributed data processing
 ]
 
 [project.optional-dependencies]
