@@ -28,14 +28,23 @@ Describe your small technical modification to the example project.
 Include:
 
 - What you changed
+    1. Made a duplicate of the example python script or module to modify.
+    2. Added a function to count the number of customers per region.
+    3. Added a function to summarize sales by campaignID. We do not have a campaign table otherwise, the summary would have    been by campaign name.
 - Why you chose that change
+    This allowed me to explore this data in a different way.
 - How you verified that it worked
+    The changes in the project did work.
 - What result, output, chart, metric, or behavior confirmed the change
-
-Compared with the example project,
-explain what is different and why the change matters.
-
-Was it easy, or surprisingly challenging and why do you think so?
+![Project Charts](./docs/images/Figure_3.png)
+  The campaign with ID 3 has the highest sales amount whereas ID 2 has the lowest sales amount.
+  The eastern region having the highest sales and number of customers.
+  The central region does not have the lowest number of customers despite having the lowest sales amount.
+- Compared with the example project,explain what is different and why the change matters.
+  Two additional bar charts were introduce. One to summarize sales by campaign ID and the other presented the frequency of
+  people in the various regions.
+- Was it easy, or surprisingly challenging and why do you think so?
+  Was moderate. I was able to implement with minimal challenges.
 
 ## Phase 5. Custom Project (OPTIONAL in Module 1)
 
@@ -75,3 +84,4 @@ Include:
 - What kinds of real business problems this data could help answer
 
 Display at least one screenshot showing your work.
+![Total Sales by Region](./docs/images/Figure_3.png)
